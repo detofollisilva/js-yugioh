@@ -1,0 +1,176 @@
+
+   body {
+  cursor: url("../assets/cursor/yugicursor.png") 0 0, auto !important;
+}
+
+.bg-video {
+    position: absolute;
+    z-index: -2;
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+
+}
+
+.bg-video video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100vh;
+    width: 100vw;
+    object-fit: cover;
+}
+
+.bg-video::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100vh;
+    width: 100vw;
+    background: rgba(0, 0, 0, 0.7);
+}
+
+.container {
+    position: relative;
+    z-index: 3;
+    display: flex;
+    height: 100vh;
+}
+
+.container__left {
+    width: 35%;
+    min-width: 300px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.score_box {
+  background-color: #fff;
+  padding: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center; /* Centraliza o texto */
+  text-align: center; /* Garante centralização do texto */
+}
+
+.container__right {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 65%;
+
+}
+
+
+.card-box {
+
+    height: 13rem;
+    width: 70vw;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+
+}
+
+.score_box {
+    background-color: #fff;
+    padding: 30px;
+
+}
+
+.frame {
+    border: 3px solid #000;
+    border-radius: 5px;
+}
+
+.card_details {
+    background-color: #fff;
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 6rem;
+    width: 100%;
+}
+
+#card-name {
+  font-size: 0.9rem;
+  font-weight: bold;
+  margin-bottom: 0.8rem; /* espaçamento entre nome e atributo */
+}
+
+#card-type {
+    font-size: 1rem;
+}
+
+.card-box__container {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 0.3rem;
+}
+
+.card-versus__container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    /* centraliza horizontalmente */
+    justify-content: center;
+    /* centraliza verticalmente */
+    height: 100vh;
+    /* ocupa toda a altura da tela */
+    position: relative;
+    /* mantém alinhamento relativo ao container principal */
+}
+
+.versus-top {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6rem;
+    /* espaço entre as cartas */
+    width: 100%;
+}
+
+.versus-bottom {
+    display: flex;
+    justify-content: center;
+    margin-top: 2rem;
+}
+
+
+
+#next-duel {
+    display: none;
+}
+
+.card-infield {
+    width: 125px;
+    height: 180px;
+    border: 2px solid #fff;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: transparent;
+
+}
+
+.card {
+transition: transform 0.3s ease-in-out;
+}
+
+.card:hover{
+transform: scale(1.2);
+}
+
